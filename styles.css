@@ -42,7 +42,6 @@ header .navbar {
 }
 
 .navbar a {
-  border-style: solid;
   font-size: 15px;
   font-weight: bold;
   color: white;
@@ -103,4 +102,5 @@ header .navbar {
   background: black;
   color: white;
   text-align: center;
+
 }
